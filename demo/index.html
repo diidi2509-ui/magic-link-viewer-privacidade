@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magic Link Viewer — accessibility service demo</title>
+<style>
+  body { margin: 0; background: #0B0F1A; color: #E8EDF2; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 16px; }
+  video { width: 100%; max-height: 80vh; background: #000; border-radius: 8px; }
+  a { color: #8ab4f8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Magic Link Viewer — how the accessibility service is used</h1>
+  <p>The service only runs after the person reads the in-app disclosure ("Before you continue") and turns it on
+  in Android's Accessibility settings, accepting the system's own confirmation. Once on, it reads the text visible on
+  screen, finds web addresses written as plain text and draws a small tappable layer over each one; tapping opens the
+  address in the browser. Everything is processed on the device: the app has no internet permission and stores nothing.</p>
+  <video controls playsinline preload="metadata" src="accessibility-demo.mp4"></video>
+  <p>Steps shown: open the app → Enable accessibility service → the disclosure → Continue to Accessibility Settings →
+  Magic Link Viewer → turn it on → Allow → back in the app the addresses are underlined → tapping one opens the browser.</p>
+  <p><a href="accessibility-demo.mp4">Download the video (MP4)</a></p>
+</main>
+</body>
+</html>
